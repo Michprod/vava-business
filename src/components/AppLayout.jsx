@@ -10,6 +10,7 @@ export function AppLayout({ children }) {
     if (path.includes('ventes')) return 'ventes';
     if (path.includes('tresorerie')) return 'tresorerie';
     if (path.includes('crm')) return 'crm';
+    if (path.includes('grades')) return 'grades';
     return 'dashboard';
   };
   
@@ -18,6 +19,7 @@ export function AppLayout({ children }) {
     if (path.includes('ventes')) return 'Nouvelle Vente';
     if (path.includes('tresorerie')) return 'Trésorerie';
     if (path.includes('crm')) return 'CRM 360°';
+    if (path.includes('grades')) return 'Gestion des Notes';
     if (path.includes('fournisseurs')) return 'Mes Fournisseurs';
     if (path.includes('offres')) return 'Offres Commerciales';
     return 'Tableau de bord';
@@ -50,6 +52,10 @@ export function AppLayout({ children }) {
           <a href="/crm" className={`flex items-center gap-3 px-4 py-3 rounded-xl transition-colors ${getActiveTab() === 'crm' ? 'bg-blue-600/10 text-blue-400 border border-blue-400/20' : 'text-slate-400 hover:bg-slate-800'}`}>
             <span className="material-symbols-outlined">groups</span>
             <span className="font-medium">CRM</span>
+          </a>
+          <a href="/grades" className={`flex items-center gap-3 px-4 py-3 rounded-xl transition-colors ${getActiveTab() === 'grades' ? 'bg-blue-600/10 text-blue-400 border border-blue-400/20' : 'text-slate-400 hover:bg-slate-800'}`}>
+            <span className="material-symbols-outlined">school</span>
+            <span className="font-medium">Notes</span>
           </a>
         </nav>
         <div className="p-6 mt-auto border-t border-slate-800">

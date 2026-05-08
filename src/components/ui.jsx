@@ -29,6 +29,7 @@ export function BottomNav({ active }) {
     { id: 'ventes', label: 'Ventes', icon: 'point_of_sale', href: '/ventes' },
     { id: 'tresorerie', label: 'Tréso', icon: 'account_balance_wallet', href: '/tresorerie' },
     { id: 'crm', label: 'CRM', icon: 'groups', href: '/crm' },
+    { id: 'grades', label: 'Notes', icon: 'school', href: '/grades' },
   ];
 
   return (

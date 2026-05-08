@@ -7,6 +7,7 @@ import Tresorerie from './pages/Tresorerie';
 import CRM from './pages/CRM';
 import Offres from './pages/Offres';
 import Fournisseurs from './pages/Fournisseurs';
+import Grades from './pages/Grades';
 
 function App() {
   return (
@@ -20,6 +21,7 @@ function App() {
           <Route path="/crm" element={<CRM />} />
           <Route path="/offres" element={<Offres />} />
           <Route path="/fournisseurs" element={<Fournisseurs />} />
+          <Route path="/grades" element={<Grades />} />
         </Routes>
       </AppLayout>
     </Router>
